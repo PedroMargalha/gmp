@@ -1,10 +1,10 @@
 #include <stdio.h>
-#include <stdlib.h>
 #include <gmp.h>
-#include <time.h>
 #include <math.h>
+#include <time.h>
 
 #include "constantes.h"
+
 
 int main(int argc, char* argv[]){
 	int i;	
